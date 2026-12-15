@@ -31,4 +31,4 @@ Give each post a unique lowercase slug such as `lake-walk`. Gatsby reads it thro
 
 Run `npm run build` and publish the contents of `public/` at your domain root. Configure your host to build from your publishing branch after each push. Pages CMS commits the files to GitHub. Your host runs the build and deploys the result.
 
-[Gatsby setup guide](https://pagescms.org/docs/integrations/gatsby/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/)
+[Gatsby setup guide](https://pagescms.org/docs/integrations/gatsby/) · [Pages CMS configuration](https://pagescms.org/docs/configuration/) · [MIT license](LICENSE)
