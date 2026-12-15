@@ -1,0 +1,17 @@
+media:
+  input: static/uploads
+  output: /uploads
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: content/blog
+    filename: '{slug}.md'
+    fields:
+      - { name: title, type: string, required: true }
+      - { name: slug, type: string, required: true, pattern: { regex: "^[a-z0-9]+(-[a-z0-9]+)*$", message: "Use lowercase words separated by hyphens." } }
+      - { name: description, type: text }
+      - { name: author, type: string }
+      - { name: date, type: date, required: true }
+      - { name: cover, type: image }
+      - { name: body, type: rich-text }
