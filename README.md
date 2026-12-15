@@ -25,7 +25,7 @@ Open [localhost:8000](http://localhost:8000/). Pull the latest commit after savi
 - [`content/blog/`](content/blog/) contains the posts and their YAML front matter.
 - [`static/uploads/`](static/uploads/) stores images. Select a cover in the editor.
 
-Give each post a unique lowercase slug such as `lake-walk`. Gatsby reads it through GraphQL and builds a page at `/posts/lake-walk/`. Changing a title keeps the URL. The filesystem source and Remark plugin are configured in `gatsby-config.js`.
+Give each post a unique lowercase slug such as `lake-walk`. Pages CMS uses it to name the new file `lake-walk.md`. Gatsby reads the slug through GraphQL and builds a page at `/posts/lake-walk/`. Changing a title keeps the URL. The filesystem source and Remark plugin are configured in `gatsby-config.js`.
 
 ## Build and deploy
 
